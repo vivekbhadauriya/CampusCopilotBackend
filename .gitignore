@@ -1,6 +1,11 @@
 # Environment variables
 .env
 .env.*
+!.env.example
+
+# Databases
+*.db
+*.sqlite3
 
 # Python
 __pycache__/

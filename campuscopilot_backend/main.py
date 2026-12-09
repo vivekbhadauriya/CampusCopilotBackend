@@ -51,7 +51,7 @@ async def read_root():
     return {
         "message": "CampusCopilot backend is running!",
         "status": "healthy",
-        "llm_provider": "Google Generative AI (via LangChain)"
+        "llm_provider": "Mixtral-8x7B (via LangChain & HuggingFaceHub)"
     }
 
 @app.get("/health")
@@ -59,14 +59,13 @@ async def health_check():
     """Health check endpoint."""
     return {
         "status": "healthy",
-        "llm_provider": "Google Generative AI (via LangChain)"
+        "llm_provider": "Mixtral-8x7B (via LangChain & HuggingFaceHub)"
     }
 
 @app.get("/model/status")
 async def model_status_check():
     """Check the status of the LLM provider."""
-    # For cloud LLMs, we can't check model status directly, but we can show config
     return {
         "status": "cloud",
-        "llm_provider": "Google Generative AI (via LangChain)"
+        "llm_provider": "Mixtral-8x7B (via LangChain & HuggingFaceHub)"
     }
